@@ -28,90 +28,162 @@
     <meta name="twitter:image:alt" content="Tu Mejor Versión, blog de bienestar y productos FWP Chile">
 
     <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-            "@context": "https://schema.org",
-            "@graph": [
+            "@type": "CollectionPage",
+            "@id": "https://tumejorversion.org/blog/#webpage",
+            "url": "https://tumejorversion.org/blog/",
+            "name": "Blog de Bienestar y Productos FWP | Tu Mejor Versión",
+            "description": "Guías claras sobre hábitos, preparación responsable y productos FWP Chile para elegir con información y acompañar tu rutina diaria.",
+            "isPartOf": {
+                "@id": "https://tumejorversion.org/#website"
+            },
+            "breadcrumb": {
+                "@id": "https://tumejorversion.org/blog/#breadcrumb"
+            },
+            "mainEntity": {
+                "@id": "https://tumejorversion.org/blog/#articles"
+            },
+            "inLanguage": "es-CL"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://tumejorversion.org/blog/#breadcrumb",
+            "itemListElement": [
                 {
-                    "@type": "CollectionPage",
-                    "@id": "https://tumejorversion.org/blog/#webpage",
-                    "url": "https://tumejorversion.org/blog/",
-                    "name": "Blog de Bienestar y Productos FWP | Tu Mejor Versión",
-                    "description": "Guías claras sobre hábitos, preparación responsable y productos FWP Chile para elegir con información y acompañar tu rutina diaria.",
-                    "isPartOf": {
-                        "@id": "https://tumejorversion.org/#website"
-                    },
-                    "breadcrumb": {
-                        "@id": "https://tumejorversion.org/blog/#breadcrumb"
-                    },
-                    "mainEntity": {
-                        "@id": "https://tumejorversion.org/blog/#articles"
-                    },
-                    "inLanguage": "es-CL"
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Inicio",
+                    "item": "https://tumejorversion.org/"
                 },
                 {
-                    "@type": "BreadcrumbList",
-                    "@id": "https://tumejorversion.org/blog/#breadcrumb",
-                    "itemListElement": [
-                        {
-                            "@type": "ListItem",
-                            "position": 1,
-                            "name": "Inicio",
-                            "item": "https://tumejorversion.org/"
-                        },
-                        {
-                            "@type": "ListItem",
-                            "position": 2,
-                            "name": "Blog",
-                            "item": "https://tumejorversion.org/blog/"
-                        }
-                    ]
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://tumejorversion.org/blog/"
+                }
+            ]
+        },
+        {
+            "@type": "ItemList",
+            "@id": "https://tumejorversion.org/blog/#articles",
+            "name": "Artículos publicados",
+            "numberOfItems": 18,
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Cómo elegir un producto FWP según tu objetivo y tu rutina",
+                    "url": "https://tumejorversion.org/blog/como-elegir-producto-fwp-segun-tu-rutina/"
                 },
                 {
-                    "@type": "ItemList",
-                    "@id": "https://tumejorversion.org/blog/#articles",
-                    "name": "Artículos publicados",
-                    "numberOfItems": 6,
-                    "itemListElement": [
-                        {
-                            "@type": "ListItem",
-                            "position": 1,
-                            "name": "Cómo elegir un producto FWP según tu objetivo y tu rutina",
-                            "url": "https://tumejorversion.org/blog/como-elegir-producto-fwp-segun-tu-rutina/"
-                        },
-                        {
-                            "@type": "ListItem",
-                            "position": 2,
-                            "name": "Energía y enfoque: hábitos para días exigentes",
-                            "url": "https://tumejorversion.org/blog/energia-y-enfoque-habitos-para-dias-exigentes/"
-                        },
-                        {
-                            "@type": "ListItem",
-                            "position": 3,
-                            "name": "24BURN y 24BURN+: diferencias para elegir con claridad",
-                            "url": "https://tumejorversion.org/blog/24burn-vs-24burn-plus-diferencias/"
-                        },
-                        {
-                            "@type": "ListItem",
-                            "position": 4,
-                            "name": "Fibra y probióticos: cómo integrarlos a tu rutina",
-                            "url": "https://tumejorversion.org/blog/fibra-probioticos-y-rutina-digestiva/"
-                        },
-                        {
-                            "@type": "ListItem",
-                            "position": 5,
-                            "name": "Colágeno y bienestar: cómo integrarlo a una rutina realista",
-                            "url": "https://tumejorversion.org/blog/colageno-y-rutina-de-bienestar/"
-                        },
-                        {
-                            "@type": "ListItem",
-                            "position": 6,
-                            "name": "Cafeína añadida y natural en suplementos: cómo distinguirlas",
-                            "url": "https://tumejorversion.org/blog/cafeina-en-suplementos/"
-                        }
-                    ]
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Energía y enfoque: hábitos para días exigentes",
+                    "url": "https://tumejorversion.org/blog/energia-y-enfoque-habitos-para-dias-exigentes/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "24BURN y 24BURN+: diferencias para elegir con claridad",
+                    "url": "https://tumejorversion.org/blog/24burn-vs-24burn-plus-diferencias/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Fibra y probióticos: cómo integrarlos a tu rutina",
+                    "url": "https://tumejorversion.org/blog/fibra-probioticos-y-rutina-digestiva/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 5,
+                    "name": "Colágeno y bienestar: cómo integrarlo a una rutina realista",
+                    "url": "https://tumejorversion.org/blog/colageno-y-rutina-de-bienestar/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 6,
+                    "name": "Cómo preparar suplementos FWP: porciones y agua",
+                    "url": "https://tumejorversion.org/blog/como-preparar-suplementos-fwp/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 7,
+                    "name": "Cómo construir una rutina de bienestar sostenible",
+                    "url": "https://tumejorversion.org/blog/construir-una-rutina-de-bienestar-sostenible/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 8,
+                    "name": "Cómo leer la etiqueta de un suplemento alimenticio",
+                    "url": "https://tumejorversion.org/blog/como-leer-etiqueta-suplemento-alimenticio/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 9,
+                    "name": "Hidratación y suplementos en tu rutina",
+                    "url": "https://tumejorversion.org/blog/hidratacion-y-suplementos-en-la-rutina/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 10,
+                    "name": "Energía para trabajo, estudio o entrenamiento",
+                    "url": "https://tumejorversion.org/blog/energia-para-trabajo-estudio-o-entrenamiento/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 11,
+                    "name": "Cómo sumar fibra a tu rutina sin atajos",
+                    "url": "https://tumejorversion.org/blog/fibra-en-la-rutina-sin-atajos/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 12,
+                    "name": "Rutina de belleza desde la nutrición",
+                    "url": "https://tumejorversion.org/blog/rutina-de-belleza-desde-la-nutricion/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 13,
+                    "name": "Siete preguntas antes de comprar un suplemento",
+                    "url": "https://tumejorversion.org/blog/preguntas-antes-de-comprar-suplemento/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 14,
+                    "name": "Pedido individual o Ignition Pack: qué revisar",
+                    "url": "https://tumejorversion.org/blog/pedido-individual-vs-ignition-packs/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 15,
+                    "name": "Cómo llevar un registro de hábitos durante 30 días",
+                    "url": "https://tumejorversion.org/blog/registro-de-habitos-30-dias/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 16,
+                    "name": "Tipos de colágeno: I, II, III e hidrolizado",
+                    "url": "https://tumejorversion.org/blog/tipos-de-colageno/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 17,
+                    "name": "Cafeína añadida y natural en suplementos: cómo distinguirlas",
+                    "url": "https://tumejorversion.org/blog/cafeina-en-suplementos/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 18,
+                    "name": "Prebióticos, probióticos y fibra: qué diferencia hay",
+                    "url": "https://tumejorversion.org/blog/prebioticos-probioticos-y-fibra/"
                 }
             ]
         }
+    ]
+}
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -140,8 +212,7 @@
                     <p class="eyebrow">Contenido para elegir con claridad</p>
                     <h1>Bienestar sin atajos ni promesas vacías</h1>
                     <p class="lead">
-                        Quince guías evergreen para entender mejor cada alternativa, preparar los productos de forma
-                        responsable y construir hábitos que sí tengan sentido dentro de tu rutina.
+                        Guías para comparar productos FWP, entender sus etiquetas y aprender a prepararlos.
                     </p>
                 </div>
                 <div class="hero-media">
@@ -155,17 +226,18 @@
             <div class="page-shell">
                 <div class="section-heading">
                     <p class="eyebrow">Artículo más reciente</p>
-                    <h2>Colágeno y bienestar dentro de una rutina realista</h2>
+                    <h2>Prebióticos, probióticos y fibra: qué diferencia hay</h2>
                     <p>
-                        Publicaremos dos guías por semana, después de su revisión editorial.
+                        Aprende a distinguir estos términos y a reconocerlos en una etiqueta.
                     </p>
+                    <a class="text-link" href="./prebioticos-probioticos-y-fibra/">Leer la guía →</a>
                 </div>
 
                 <div class="article-grid">
                     <article class="article-card">
                         <img src="../images/logo.png" alt="" width="1285" height="1276" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Publicación 1</span>
+                            <span class="week-label">Guía para elegir productos</span>
                             <h2>Cómo elegir un producto FWP según tu objetivo y tu rutina</h2>
                             <p>Una comparación práctica entre energía, activación, digestión, belleza y bienestar.</p>
                             <a class="text-link" href="./como-elegir-producto-fwp-segun-tu-rutina/">Leer la guía →</a>
@@ -175,7 +247,7 @@
                     <article class="article-card">
                         <img src="../Eboost/images/caja-eboost-card.png" alt="" width="841" height="800" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Publicación 2</span>
+                            <span class="week-label">Hábitos para días exigentes</span>
                             <h2>Energía y enfoque: hábitos para días exigentes</h2>
                             <p>Cómo ordenar descanso, alimentación y pausas antes de sumar un suplemento a tu jornada.</p>
                             <a class="text-link" href="./energia-y-enfoque-habitos-para-dias-exigentes/">Leer la guía
@@ -188,7 +260,7 @@
                             alt="Doypack de 24BURN+ sabor té limón de FWP Chile" width="278" height="360"
                             loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 2 · Publicación 1</span>
+                            <span class="week-label">Comparación de productos</span>
                             <h2>24BURN y 24BURN+: diferencias para elegir con claridad</h2>
                             <p>Formato, porción, ingredientes y enfoque: son productos distintos y conviene separarlos.</p>
                             <a class="text-link" href="./24burn-vs-24burn-plus-diferencias/">Leer la comparación →</a>
@@ -199,7 +271,7 @@
                         <img src="../Liv/Images/liv-doypack-chile-web.png" alt="" width="1385" height="1000"
                             loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 2 · Publicación 2</span>
+                            <span class="week-label">Guía de bienestar digestivo</span>
                             <h2>Fibra y probióticos: cómo integrarlos a tu rutina</h2>
                             <p>Hábitos cotidianos, criterios útiles y una mirada clara a LIV dentro de una alimentación equilibrada.</p>
                             <a class="text-link" href="./fibra-probioticos-y-rutina-digestiva/">Leer la guía →</a>
@@ -210,7 +282,7 @@
                         <img src="../Renova-Plus/images/renova-plus-card-transparent.png" alt="" width="278" height="360"
                             loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 3 · Publicación 1</span>
+                            <span class="week-label">Guía sobre colágeno</span>
                             <h2>Colágeno y bienestar: cómo integrarlo a una rutina realista</h2>
                             <p>Qué lugar puede ocupar RENÖVA+ junto a alimentación, movimiento y cuidado diario.</p>
                             <a class="text-link" href="./colageno-y-rutina-de-bienestar/">Leer la guía →</a>
@@ -220,7 +292,7 @@
                     <article class="article-card">
                         <img src="../images/logo.png" alt="" width="1285" height="1276" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 3 · Publicación 2</span>
+                            <span class="week-label">Guía de preparación</span>
                             <h2>Cómo preparar suplementos FWP: porciones y agua</h2>
                             <p>La medida y el volumen de agua correctos para cada preparación.</p>
                             <a class="text-link" href="./como-preparar-suplementos-fwp/">Leer la guía →</a>
@@ -230,7 +302,7 @@
                     <article class="article-card">
                         <img src="../images/logo.png" alt="" width="1285" height="1276" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 4 · Publicación 2</span>
+                            <span class="week-label">Hábitos de bienestar</span>
                             <h2>Cómo construir una rutina de bienestar sostenible</h2>
                             <p>Un sistema sencillo para elegir hábitos, observar tu experiencia y ajustar con criterio.</p>
                             <a class="text-link" href="./construir-una-rutina-de-bienestar-sostenible/">Leer la guía
@@ -241,7 +313,7 @@
                     <article class="article-card">
                         <img src="../images/logo.png" alt="" width="1285" height="1276" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 5 · Publicación 1</span>
+                            <span class="week-label">Guía para leer etiquetas</span>
                             <h2>Cómo leer la etiqueta de un suplemento alimenticio</h2>
                             <p>Una ruta simple por porción, ingredientes, alérgenos, advertencias y preparación.</p>
                             <a class="text-link" href="./como-leer-etiqueta-suplemento-alimenticio/">Leer la guía →</a>
@@ -250,7 +322,7 @@
                     <article class="article-card">
                         <img src="../images/logo.png" alt="" width="1285" height="1276" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 5 · Publicación 2</span>
+                            <span class="week-label">Guía de hidratación</span>
                             <h2>Hidratación y suplementos en tu rutina</h2>
                             <p>Cómo distinguir el agua de preparación de una hidratación cotidiana suficiente.</p>
                             <a class="text-link" href="./hidratacion-y-suplementos-en-la-rutina/">Leer la guía →</a>
@@ -260,7 +332,7 @@
                     <article class="article-card">
                         <img src="../Eboost/images/caja-eboost-card.png" alt="" width="841" height="800" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 6 · Publicación 1</span>
+                            <span class="week-label">Energía en tu rutina</span>
                             <h2>Energía para trabajo, estudio o entrenamiento</h2>
                             <p>Un mismo día exigente puede necesitar hábitos distintos antes de elegir un producto.</p>
                             <a class="text-link" href="./energia-para-trabajo-estudio-o-entrenamiento/">Leer la guía
@@ -272,7 +344,7 @@
                         <img src="../Liv/Images/liv-doypack-chile-web.png" alt="" width="1385" height="1000"
                             loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 6 · Publicación 2</span>
+                            <span class="week-label">Fibra en la alimentación</span>
                             <h2>Cómo sumar fibra a tu rutina sin atajos</h2>
                             <p>Ideas para incorporarla a tus comidas de forma gradual y revisar qué aporta LIV.</p>
                             <a class="text-link" href="./fibra-en-la-rutina-sin-atajos/">Leer la guía →</a>
@@ -283,7 +355,7 @@
                         <img src="../Renova-Plus/images/renova-plus-card-transparent.png" alt="" width="278" height="360"
                             loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 7 · Publicación 1</span>
+                            <span class="week-label">Nutrición y cuidado diario</span>
                             <h2>Rutina de belleza desde la nutrición</h2>
                             <p>Alimentación, hidratación, descanso y expectativas realistas antes que promesas rápidas.</p>
                             <a class="text-link" href="./rutina-de-belleza-desde-la-nutricion/">Leer la guía →</a>
@@ -293,7 +365,7 @@
                     <article class="article-card">
                         <img src="../images/tmv-logo-completo-transparente.png" alt="" width="1536" height="1024" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 7 · Publicación 2</span>
+                            <span class="week-label">Guía de compra</span>
                             <h2>Siete preguntas antes de comprar un suplemento</h2>
                             <p>Objetivo, ingredientes, porción y advertencias que conviene confirmar.</p>
                             <a class="text-link" href="./preguntas-antes-de-comprar-suplemento/">Leer la guía →</a>
@@ -303,7 +375,7 @@
                     <article class="article-card">
                         <img src="../images/tmv-logo-completo-transparente.png" alt="" width="1536" height="1024" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 8 · Publicación 1</span>
+                            <span class="week-label">Comparación de pedidos</span>
                             <h2>Pedido individual o Ignition Pack: qué revisar</h2>
                             <p>Qué información pedir para comparar una compra personal con una propuesta de pack.</p>
                             <a class="text-link" href="./pedido-individual-vs-ignition-packs/">Leer la guía →</a>
@@ -313,7 +385,7 @@
                     <article class="article-card">
                         <img src="../images/logo.png" alt="" width="1285" height="1276" loading="lazy">
                         <div class="article-card-content">
-                            <span class="week-label">Semana 8 · Publicación 2</span>
+                            <span class="week-label">Seguimiento de hábitos</span>
                             <h2>Cómo llevar un registro de hábitos durante 30 días</h2>
                             <p>Una forma simple de observar constancia, preparación y dudas sin perseguir garantías.</p>
                             <a class="text-link" href="./registro-de-habitos-30-dias/">Leer la guía →</a>
