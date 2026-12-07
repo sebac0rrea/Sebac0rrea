@@ -635,3 +635,15 @@ tr:last-child td {
 .guide-card .ask-link { color: #8ce9af; border: 1px solid #43835b; }
 .guide-card a:hover { text-decoration: underline; }
 @media (max-height: 740px) { .guide-card { position: static; } }
+
+.theme-magenta .related-reading { --theme-soft: #25141f; }
+.theme-magenta .reading-links span { color: #ffa5d9; }
+.related-reading {scroll-margin-top:90px; padding:36px 0 64px; border-top:1px solid var(--line);}
+.related-reading h2 {font-size:clamp(1.75rem,4vw,2.4rem); margin:0 0 22px;line-height:1.2}
+.reading-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.reading-links a {padding:clamp(20px,3vw,32px);border:1px solid color-mix(in srgb, var(--theme) 32%, #212121);border-radius:16px;background:linear-gradient(130deg,var(--theme-soft),#110f11);display:flex;flex-direction:column;text-decoration:none;color:#fff}
+.reading-links a:hover,.reading-links a:focus-visible {border-color:var(--theme)}
+.reading-links h3 {font-size:1.4rem;line-height:1.25;margin:0}
+.reading-links p {font-size:1rem;line-height:1.55;color:#dfd4db;margin:12px 0 22px}
+.reading-links span {color:color-mix(in srgb, var(--theme) 58%, white);font-weight:700;margin-top:auto}
+@media(max-width:680px){.reading-links {grid-template-columns:1fr}}
