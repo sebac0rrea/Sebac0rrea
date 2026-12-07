@@ -219,25 +219,8 @@
             background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
         }
     </style>
-    <!-- Meta Pixel Code -->
-    <script>
-        !function (f, b, e, v, n, t, s) {
-            if (f.fbq) return; n = f.fbq = function () {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-            n.queue = []; t = b.createElement(e); t.async = !0;
-            t.src = v; s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '841830128182783');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" alt="" style="display:none"
-            src="https://www.facebook.com/tr?id=841830128182783&ev=PageView&noscript=1" /></noscript>
-    <!-- End Meta Pixel Code -->
+
+    <script defer src="/medicion.js"></script>
 </head>
 
 <body class="pb-24 text-gray-100 antialiased selection:bg-gray-700 selection:text-white md:pb-0">
@@ -466,7 +449,7 @@
                 </p>
                 <a href="https://wa.me/56959744777?text=Hola%2C%20%C2%BFme%20pueden%20ayudar%20a%20elegir%20un%20producto%20FWP%20seg%C3%BAn%20mi%20objetivo%3F%0A%0AMi%20nombre%20es%3A%20"
                     target="_blank" rel="noopener noreferrer"
-                    onclick="fbq('track', 'Contact'); fbq('trackCustom', 'click_whatsapp_asesoria');"
+                    data-meta-event="click_whatsapp_asesoria"
                     class="inline-flex w-full sm:w-auto items-center justify-center bg-[#25D366] hover:bg-[#20bd5a] text-black font-bold text-lg py-4 px-8 rounded-xl transition-all duration-300 hover:-translate-y-1">
                     QUIERO PEDIR ORIENTACIÓN
                 </a>
@@ -599,7 +582,7 @@
 
             <a href="https://wa.me/56959744777?text=Hola%2C%20quiero%20conocer%20c%C3%B3mo%20funciona%20la%20oportunidad%20de%20compartir%20productos%20FWP%2C%20comprar%20al%20por%20mayor%20y%20generar%20ingresos%20extra.%0A%0AMi%20nombre%20es%3A%20"
                 target="_blank" rel="noopener noreferrer"
-                onclick="fbq('track', 'Contact'); fbq('trackCustom', 'click_whatsapp_oportunidad');"
+                data-meta-event="click_whatsapp_oportunidad"
                 class="inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold text-xl py-5 px-12 rounded-xl shadow-2xl transition-all duration-300 hover:-translate-y-1">
                 QUIERO CONOCER LA OPORTUNIDAD
             </a>
