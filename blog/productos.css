@@ -1,0 +1,13 @@
+[data-product="renova-plus"]{--accent:#ffa5d9;--wash:#602044}
+[data-product="liv"]{--accent:#72e3e2;--wash:#104649}
+[data-product="eboost"]{--accent:#ffab62;--wash:#632d11}
+[data-product="24burn"]{--accent:#bfeb64;--wash:#344810}
+[data-product="24burn-plus"]{--accent:#55cb94;--wash:#095035}
+[data-product="compare"]{--accent:#e1dcd2;--wash:#373632}
+.latest:not([data-product]),[data-product="general"]{--accent:#e1dcd2;--wash:#373632}
+.latest{background:radial-gradient(ellipse at top right,var(--wash),transparent 72%),#101012;border-color:color-mix(in srgb,var(--accent) 43%,#151515)}
+.latest .eyebrow{color:var(--accent)}
+.latest h2{color:white}
+.latest p{color:#e7e5e7}
+.latest .text-link{background:var(--accent);color:#101013}
+.latest .text-link:hover{filter:brightness(1.1)}
