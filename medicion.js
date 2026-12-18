@@ -16,11 +16,37 @@
   function google(...args) {
     if (gaId) window.gtag(...args);
   }
+  function campaignConfig() {
+    const landing = new URL(page, location.origin);
+    const query = new URLSearchParams(location.search);
+    const fields = {};
+    // Only forward campaign labels, never the full query string or fragment.
+    for (const name of ['source', 'medium', 'campaign', 'content', 'term']) {
+      const key = 'utm_' + name;
+      const values = query.getAll(key);
+      if (values.length !== 1 || !/^[a-z0-9][a-z0-9_-]{0,79}$/i.test(values[0]) ||
+          /\d{8,}/.test(values[0])) continue;
+      landing.searchParams.set(key, values[0]);
+      fields[name === 'campaign' ? 'campaign_name' : 'campaign_' + name] = values[0];
+    }
+    return {page_location: landing.href, ...fields};
+  }
   if (gaId) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     google('js', new Date());
-    google('config', gaId, {page_location: location.origin + page, allow_google_signals: false,
+    const campaign = campaignConfig();
+    // GA4 may read the browser URL directly before processing the config.
+    // Clean mixed UTM links before loading tags, without adding a history entry.
+    if (Array.from(new URLSearchParams(location.search).keys()).some(k => /^utm_/i.test(k))) {
+      const search = new URL(campaign.page_location).search;
+      if (search !== location.search) {
+        const clean = new URL(location.href);
+        clean.search = search;
+        history.replaceState(history.state, '', clean.href);
+      }
+    }
+    google('config', gaId, {...campaign, allow_google_signals: false,
       allow_ad_personalization_signals: false});
     load('https://www.googletagmanager.com/gtag/js?id=' + gaId);
   }
